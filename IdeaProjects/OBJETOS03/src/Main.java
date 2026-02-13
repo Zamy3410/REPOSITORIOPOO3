@@ -5,5 +5,13 @@ public class Main {
         System.out.println("PRIMEROS COMANDOS DE GIT");
         System.out.println("Samuel Arias - Phyton");
 
-    }
+        System.out.println("1. Comandos de git vistos");
+        System.out.println("2. git add");
+        System.out.println("3. git push");
+        System.out.println("4. git switch");
+
+
+
+
+}
 }
